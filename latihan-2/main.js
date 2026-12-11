@@ -56,6 +56,8 @@ function onNewText() {
   btn.textContent = 'sudah di klikk!'
 }
 
+
+
 function onColor() {
   btn2.style.backgroundColor = 'red'
   const newText = document.createElement('p')
